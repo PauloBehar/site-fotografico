@@ -2053,3 +2053,37 @@ img {
 .book .nb {
   white-space: nowrap;
 }
+
+/* Botão "Quero ser avisado" (abre um e-mail já escrito) */
+.book .book__notify {
+  margin-top: 1.6rem;
+}
+
+.book__button {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: #efe9dc;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  transition: background 300ms ease, color 300ms ease;
+}
+
+.book__button:hover,
+.book__button:focus-visible {
+  background: var(--gold);
+  color: #0f0f0e;
+}
+
+.book__mail {
+  display: block;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.book__mail a {
+  color: inherit;
+}
