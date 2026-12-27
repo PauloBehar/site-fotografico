@@ -9,14 +9,14 @@
       content="Fotografia de Paulo Behar: fine art, livros e exposições."
     >
     <title>Paulo Behar — Fotografia</title>
-    <link rel="stylesheet" href="codigo/styles.css?v=202611132100">
+    <link rel="stylesheet" href="codigo/styles.css?v=202612271600">
     <script>
       // A abertura aparece sempre que a página inicial carrega (inclusive ao atualizar),
       // exceto quando se chega por um link direto para uma seção (ex.: index.html#livros).
       if (location.hash) document.documentElement.classList.add("intro-seen");
     </script>
-    <script src="codigo/script.js?v=202611132100" defer></script>
-    <script src="codigo/movimento.js?v=202611132100" defer></script>
+    <script src="codigo/script.js?v=202612271600" defer></script>
+    <script src="codigo/movimento.js?v=202612271600" defer></script>
   </head>
   <body>
     <div class="intro" id="intro">
@@ -57,7 +57,7 @@
         <video
           class="film__video"
           id="film-video"
-          src="site-midia/videos/felinos-do-brasil.mp4"
+          src="site-midia/videos/felinos-do-brasil.mp4?v=202612271"
           muted
           loop
           playsinline
@@ -67,7 +67,7 @@
           <div class="film__caption">
             <span class="film__author">paulo behar</span>
             <span class="gold-rule"></span>
-            <h2 class="film__title" id="film-title" data-i18n="filmTitle">felinos do brasil · o livro</h2>
+            <h2 class="film__title" id="film-title" data-i18n="filmTitle">FELINOS <small>DO</small> BRASIL · o livro</h2>
           </div>
           <button class="film__sound" type="button" id="film-sound" aria-pressed="false">
             <span class="note" aria-hidden="true">♪</span>
@@ -100,14 +100,31 @@
       <section class="zoom" id="livros" aria-labelledby="book-title">
         <div class="zoom__sticky">
           <div class="zoom__frame">
-            <img class="zoom__img" src="site-midia/fotos/destaque/felinos-capa.jpg" alt="Capa do livro Felinos do Brasil, de Paulo Behar: onça-preta caminhando na vegetação" loading="lazy" decoding="async">
+            <img class="zoom__img" src="site-midia/fotos/destaque/felinos-capa.jpg?v=202612271" alt="Capa do livro Felinos do Brasil, de Paulo Behar: onça-preta caminhando na vegetação" loading="lazy" decoding="async">
           </div>
           <div class="zoom__caption">
             <span class="zoom__kicker" data-i18n="bookKicker">o livro</span>
             <span class="zoom__rule"></span>
-            <h2 class="zoom__title sr-only" id="book-title">felinos do brasil</h2>
+            <h2 class="zoom__title sr-only" id="book-title">Felinos do Brasil</h2>
           </div>
         </div>
+      </section>
+
+      <section class="book" aria-labelledby="book-title">
+        <p class="book__lead" data-i18n="bookLead">Quatro anos à procura deles.</p>
+        <dl class="book__facts">
+          <div>
+            <dt data-i18n="bookCatsLabel">os felinos</dt>
+            <dd data-i18n="bookCats"><span class='nb'>onça-pintada ·</span> <span class='nb'>suçuarana ·</span> <span class='nb'>gato-palheiro ·</span> <span class='nb'>gato-do-mato ·</span> <span class='nb'>jaguarundi ·</span> <span class='nb'>maracajá ·</span> <span class='nb'>jaguatirica</span></dd>
+          </div>
+          <div>
+            <dt data-i18n="bookBiomesLabel">percorrendo os biomas brasileiros</dt>
+            <dd data-i18n="bookBiomes"><span class='nb'>Cerrado ·</span> <span class='nb'>Amazônia ·</span> <span class='nb'>Pampa ·</span> <span class='nb'>Pantanal ·</span> <span class='nb'>Mata Atlântica</span></dd>
+          </div>
+        </dl>
+        <p class="book__pages" data-i18n="bookPages">Um livro de 164 páginas<br><span>de contemplação e descobertas</span></p>
+        <p class="book__close" data-i18n="bookClose">Eles sempre habitaram o nosso imaginário.<br>Agora, habitam este livro.</p>
+        <p class="book__soon" data-i18n="bookSoon">Vem aí o livro.</p>
       </section>
 
       <!-- 4. galerias: a arara em voo se abre como cortina e leva às quatro galerias -->

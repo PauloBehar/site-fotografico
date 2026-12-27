@@ -1970,3 +1970,86 @@ img {
     object-fit: contain;
   }
 }
+
+/* ---------- Livro: as mesmas informações do vídeo de divulgação ---------- */
+
+.film__title small {
+  font-size: 0.8em;
+}
+
+.book {
+  padding: 1rem max(6vw, calc((100% - 44rem) / 2)) 6rem;
+  background: #0f0f0e;
+  font-variant-numeric: lining-nums;
+  text-wrap: balance;
+  font-family: var(--serif);
+  text-align: center;
+}
+
+.book p,
+.book dl,
+.book dd {
+  margin: 0;
+}
+
+.book__lead {
+  color: #efe9dc;
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.book__facts {
+  display: grid;
+  gap: 2rem;
+  padding: 2.6rem 0;
+}
+
+.book__facts dt {
+  margin-bottom: 0.6rem;
+  color: var(--gold);
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+}
+
+.book__facts dd {
+  color: var(--text);
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.book__pages {
+  color: #efe9dc;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  line-height: 1.3;
+}
+
+.book__pages span {
+  font-size: 0.72em;
+}
+
+.book .book__close {
+  margin-top: 2.4rem;
+  color: var(--text);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.book .book__soon {
+  margin-top: 2.4rem;
+  color: var(--gold);
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+}
+
+/* Celular: a capa aparece inteira, para o título não ser cortado */
+@media (max-width: 650px) {
+  .zoom__img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.book .nb {
+  white-space: nowrap;
+}

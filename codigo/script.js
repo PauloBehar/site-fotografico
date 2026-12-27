@@ -8,7 +8,7 @@ const translations = {
     galLandscapes: "paisagens",
     galArchitecture: "arquitetura &amp; cidades",
     galBlackWhite: "preto &amp; branco",
-    filmTitle: "felinos do brasil · o livro",
+    filmTitle: "FELINOS <small>DO</small> BRASIL · o livro",
     soundOn: "ligar o som",
     soundOff: "desligar o som",
     enterWithSound: "entrar com som",
@@ -23,6 +23,14 @@ const translations = {
     heroTitle: "Fotografias para olhar <em>com calma.</em>",
     doorGalleries: "galerias",
     bookKicker: "o livro",
+    bookLead: "Quatro anos à procura deles.",
+    bookCatsLabel: "os felinos",
+    bookCats: "<span class='nb'>onça-pintada ·</span> <span class='nb'>suçuarana ·</span> <span class='nb'>gato-palheiro ·</span> <span class='nb'>gato-do-mato ·</span> <span class='nb'>jaguarundi ·</span> <span class='nb'>maracajá ·</span> <span class='nb'>jaguatirica</span>",
+    bookBiomesLabel: "percorrendo os biomas brasileiros",
+    bookBiomes: "<span class='nb'>Cerrado ·</span> <span class='nb'>Amazônia ·</span> <span class='nb'>Pampa ·</span> <span class='nb'>Pantanal ·</span> <span class='nb'>Mata Atlântica</span>",
+    bookPages: "Um livro de 164 páginas<br><span>de contemplação e descobertas</span>",
+    bookClose: "Eles sempre habitaram o nosso imaginário.<br>Agora, habitam este livro.",
+    bookSoon: "Vem aí o livro.",
     heroDescription: "Um espaço para imagens, histórias e projetos autorais de Paulo Behar.",
     heroLink: "Explore o portfólio",
     heroArtLabel: "Composição gráfica abstrata em tons escuros",
@@ -54,7 +62,7 @@ const translations = {
     galLandscapes: "landscapes",
     galArchitecture: "architecture &amp; cities",
     galBlackWhite: "black &amp; white",
-    filmTitle: "felinos do brasil · the book",
+    filmTitle: "FELINOS <small>DO</small> BRASIL · the book",
     soundOn: "turn sound on",
     soundOff: "turn sound off",
     enterWithSound: "enter with sound",
@@ -69,6 +77,14 @@ const translations = {
     heroTitle: "Photographs to look at <em>slowly.</em>",
     doorGalleries: "galleries",
     bookKicker: "the book",
+    bookLead: "Four years in search of them.",
+    bookCatsLabel: "the wild cats",
+    bookCats: "<span class='nb'>jaguar ·</span> <span class='nb'>puma ·</span> <span class='nb'>pampas cat ·</span> <span class='nb'>tiger cat ·</span> <span class='nb'>jaguarundi ·</span> <span class='nb'>margay ·</span> <span class='nb'>ocelot</span>",
+    bookBiomesLabel: "across the Brazilian biomes",
+    bookBiomes: "<span class='nb'>Cerrado ·</span> <span class='nb'>Amazon ·</span> <span class='nb'>Pampa ·</span> <span class='nb'>Pantanal ·</span> <span class='nb'>Atlantic Forest</span>",
+    bookPages: "A book of 164 pages<br><span>of contemplation and discovery</span>",
+    bookClose: "They have always inhabited our imagination.<br>Now, they inhabit this book.",
+    bookSoon: "The book is coming.",
     heroDescription: "A space for images, stories and personal projects by Paulo Behar.",
     heroLink: "Explore the portfolio",
     heroArtLabel: "Abstract graphic composition in dark tones",
@@ -100,7 +116,7 @@ const translations = {
     galLandscapes: "paisajes",
     galArchitecture: "arquitectura y ciudades",
     galBlackWhite: "blanco y negro",
-    filmTitle: "felinos do brasil · el libro",
+    filmTitle: "FELINOS <small>DO</small> BRASIL · el libro",
     soundOn: "activar el sonido",
     soundOff: "desactivar el sonido",
     enterWithSound: "entrar con sonido",
@@ -115,6 +131,14 @@ const translations = {
     heroTitle: "Fotografías para mirar <em>con calma.</em>",
     doorGalleries: "galerías",
     bookKicker: "el libro",
+    bookLead: "Cuatro años en su búsqueda.",
+    bookCatsLabel: "los felinos",
+    bookCats: "<span class='nb'>jaguar ·</span> <span class='nb'>puma ·</span> <span class='nb'>gato de pajonal ·</span> <span class='nb'>tigrillo ·</span> <span class='nb'>yaguarundí ·</span> <span class='nb'>margay ·</span> <span class='nb'>ocelote</span>",
+    bookBiomesLabel: "recorriendo los biomas brasileños",
+    bookBiomes: "<span class='nb'>Cerrado ·</span> <span class='nb'>Amazonía ·</span> <span class='nb'>Pampa ·</span> <span class='nb'>Pantanal ·</span> <span class='nb'>Mata Atlántica</span>",
+    bookPages: "Un libro de 164 páginas<br><span>de contemplación y descubrimientos</span>",
+    bookClose: "Siempre habitaron nuestro imaginario.<br>Ahora, habitan este libro.",
+    bookSoon: "Muy pronto, el libro.",
     heroDescription: "Un espacio para imágenes, historias y proyectos personales de Paulo Behar.",
     heroLink: "Explora el portafolio",
     heroArtLabel: "Composición gráfica abstracta en tonos oscuros",
@@ -303,10 +327,10 @@ if (introVisible && filmVideo) {
   playFilm({ withSound: true });
 }
 
-// Celular: o filme aparece quadrado. Na cena final (a capa com o título),
-// mostra o quadro inteiro para "felinos do brasil" não ser cortado.
+// Celular: o filme aparece quadrado. Da cena da onça na praia até o fim (o livro
+// aberto que se fecha na capa), mostra o quadro inteiro para nada ser cortado.
 if (filmVideo) {
-  const COVER_AT = 101.15; // corte para a capa do livro (entra escura, a troca não aparece)
+  const COVER_AT = 91.08; // corte para a onça na praia (a troca coincide com o corte)
   const syncCover = () => {
     film.classList.toggle("is-cover", filmVideo.currentTime >= COVER_AT);
   };
